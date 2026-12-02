@@ -91,6 +91,11 @@ Quick install instructions:
   sudo dnf -y install sysbench
   ```
 
+- openSUSE:
+  ``` shell
+  sudo zypper install sysbench
+  ```
+
 - Arch Linux:
   ``` shell
   sudo pacman -Suy sysbench
@@ -161,6 +166,15 @@ build and use an older 0.5 release on Windows.
     dnf -y install mariadb-devel openssl-devel
     # For PostgreSQL support
     dnf -y install postgresql-devel
+```
+
+### SLES/openSUSE
+``` shell
+    zypper install -y make automake libtool pkgconfig libaio-devel
+    # For MySQL support
+    zypper install -y libmariadb-devel libopenssl-devel
+    # For PostgreSQL support
+    zypper install -y postgresql-devel
 ```
 
 ### macOS
